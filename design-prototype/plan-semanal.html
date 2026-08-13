@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Plan semanal — Serena Costa</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true"></div>
+    <div class="tide-lines" aria-hidden="true"></div>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="dashboard.html">
+          <div class="brand-mark" aria-hidden="true"></div>
+          <div class="brand-text">
+            <span class="brand-name">Serena Costa</span>
+            <span class="brand-tag">Consultorio</span>
+          </div>
+        </a>
+        <nav>
+          <ul class="nav-list">
+            <li><a class="nav-link" href="dashboard.html">Inicio</a></li>
+            <li><a class="nav-link" href="pacientes.html">Pacientes</a></li>
+            <li><a class="nav-link" href="agenda.html">Agenda</a></li>
+            <li><a class="nav-link active" href="consulta.html">Nueva consulta</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-foot">
+          <p class="tiny muted" style="margin: 0">Resultado del motor de reglas</p>
+          <a class="btn-logout" href="login.html">Cerrar sesión</a>
+        </div>
+      </aside>
+
+      <div>
+        <header class="mobile-top">
+          <a class="brand" href="dashboard.html">
+            <div class="brand-mark" aria-hidden="true"></div>
+            <div class="brand-text"><span class="brand-name">Plan semanal</span></div>
+          </a>
+          <div class="mobile-top-actions">
+            <a class="btn btn-ghost btn-mini" href="login.html">Salir</a>
+            <a class="btn btn-primary btn-mini" href="pdf-preview.html">PDF</a>
+          </div>
+        </header>
+
+        <main class="main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Plan generado</p>
+            <h1 class="page-title">Semana para José Paredes</h1>
+            <p class="page-sub">
+              Proteína y grasas buenas como base · sin mariscos · sustituciones manabitas con explicación.
+            </p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-secondary" href="avance.html">Ver proyección</a>
+            <a class="btn btn-primary" href="pdf-preview.html">Preparar PDF</a>
+          </div>
+        </header>
+
+        <div class="steps">
+          <div class="step done"><span class="step-num">1</span> Datos</div>
+          <span class="step-sep"></span>
+          <div class="step done"><span class="step-num">2</span> Cuestionario</div>
+          <span class="step-sep"></span>
+          <div class="step active"><span class="step-num">3</span> Plan</div>
+          <span class="step-sep"></span>
+          <div class="step"><span class="step-num">4</span> PDF</div>
+        </div>
+
+        <section class="summary-card" style="margin-bottom: 1.25rem" id="resumenPlan">
+          <div class="split-head" style="margin-bottom: 0.35rem">
+            <h2 style="margin: 0">Resumen de 1 minuto</h2>
+          </div>
+          <ol>
+            <li><strong>Meta:</strong> 85 kg (desde 94.5 kg) · plan recién acordado en consulta — sin % de avance aún.</li>
+            <li><strong>Regla 1:</strong> Proteína y grasas buenas como base (pescado, pollo, huevo, aguacate, coco — sin maní ni mariscos por alergia).</li>
+            <li><strong>Regla 2:</strong> Arroz máximo un tercio del plato — primero proteína y vegetales.</li>
+            <li><strong>Regla 3:</strong> Sin mariscos ni maní (alergias) · sin gaseosa en semana laboral.</li>
+            <li><strong>Merienda y cierre:</strong> aguacate o coco · <strong>siguiente paso:</strong> PDF e imprimir o enviar por WhatsApp.</li>
+          </ol>
+        </section>
+
+        <div class="btn-row" style="margin-bottom: 1.25rem">
+          <a class="btn btn-secondary" href="pdf-preview.html">Ver PDF</a>
+          <a class="btn btn-wa" id="btnWa" href="#" target="_blank" rel="noopener">Enviar WhatsApp</a>
+          <button class="btn btn-wa-soft" type="button" id="btnCopy">Copiar resumen</button>
+        </div>
+
+        <section class="panel" style="margin-bottom: 1.25rem">
+          <div class="split-head"><h2>Restricciones activas</h2></div>
+          <div class="btn-row">
+            <span class="chip chip-danger">Alergia: mariscos</span>
+            <span class="chip chip-danger">Alergia: maní</span>
+            <span class="chip chip-warn">Reducir arroz a ⅓ del plato</span>
+            <span class="chip">Sin gaseosa en semana laboral</span>
+            <span class="chip chip-ok">Pescado de carne / pollo / huevo / coco OK</span>
+          </div>
+        </section>
+
+        <section class="panel" style="margin-bottom: 1.25rem">
+          <div class="split-head"><h2>Menú semanal (resumen)</h2></div>
+          <div class="week-scroll">
+          <div class="week-grid">
+            <div class="day-col">
+              <div class="day-head">Lun</div>
+              <div class="meal"><span class="meal-time">Desayuno</span>Huevos + plátano verde maduro corto + café sin azúcar</div>
+              <div class="meal"><span class="meal-time">Almuerzo</span>Pollo guisado + ensalada + arroz ⅓</div>
+              <div class="meal"><span class="meal-time">Merienda</span>Aguacate con limón</div>
+              <div class="meal"><span class="meal-time">Cena</span>Tortilla de huevo + vegetales</div>
+            </div>
+            <div class="day-col">
+              <div class="day-head">Mar</div>
+              <div class="meal"><span class="meal-time">Desayuno</span>Yogur natural + coco rallado + canela</div>
+              <div class="meal"><span class="meal-time">Almuerzo</span>Corvina (no marisco) + yuca cocida porción + brócoli</div>
+              <div class="meal"><span class="meal-time">Merienda</span>Aguacate con limón</div>
+              <div class="meal"><span class="meal-time">Cena</span>Sopa ligera de pollo + vegetales</div>
+            </div>
+            <div class="day-col">
+              <div class="day-head">Mié</div>
+              <div class="meal"><span class="meal-time">Desayuno</span>Omelette + tomate</div>
+              <div class="meal"><span class="meal-time">Almuerzo</span>Carne magra + ensalada + arroz ⅓</div>
+              <div class="meal"><span class="meal-time">Merienda</span>Plátano verde asado corto</div>
+              <div class="meal"><span class="meal-time">Cena</span>Ensalada abundante + huevo</div>
+            </div>
+            <div class="day-col">
+              <div class="day-head">Jue</div>
+              <div class="meal"><span class="meal-time">Desayuno</span>Huevos + aguacate</div>
+              <div class="meal"><span class="meal-time">Almuerzo</span>Seco de pollo adaptado · menos arroz · más proteína</div>
+              <div class="meal"><span class="meal-time">Merienda</span>Coco + agua</div>
+              <div class="meal"><span class="meal-time">Cena</span>Pescado al vapor + vegetales</div>
+            </div>
+            <div class="day-col">
+              <div class="day-head">Vie</div>
+              <div class="meal"><span class="meal-time">Desayuno</span>Café + huevos + queso fresco poco</div>
+              <div class="meal"><span class="meal-time">Almuerzo</span>Guiso de lentejas + carne + ensalada</div>
+              <div class="meal"><span class="meal-time">Merienda</span>Coco fresco porción</div>
+              <div class="meal"><span class="meal-time">Cena</span>Revuelto de vegetales</div>
+            </div>
+            <div class="day-col">
+              <div class="day-head">Sáb</div>
+              <div class="meal"><span class="meal-time">Desayuno</span>Huevos + plátano</div>
+              <div class="meal"><span class="meal-time">Almuerzo</span>Comida familiar: proteína primero, arroz consciente</div>
+              <div class="meal"><span class="meal-time">Merienda</span>Fruta entera</div>
+              <div class="meal"><span class="meal-time">Cena</span>Ligera · sopa o ensalada</div>
+            </div>
+            <div class="day-col">
+              <div class="day-head">Dom</div>
+              <div class="meal"><span class="meal-time">Desayuno</span>Libre flexible · sin gaseosa</div>
+              <div class="meal"><span class="meal-time">Almuerzo</span>Pescado + vegetales + porción carbohidratos</div>
+              <div class="meal"><span class="meal-time">Merienda</span>Aguacate</div>
+              <div class="meal"><span class="meal-time">Cena</span>Cierre temprano · proteína + fibra</div>
+            </div>
+          </div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="split-head"><h2>Por qué comer así (educación al paciente)</h2></div>
+
+          <div class="why-block">
+            <h4>Brócoli antes o junto al almuerzo pesado</h4>
+            <p>
+              Aporta fibra que ralentiza la absorción de glucosa cuando hay arroz o yuca. En la práctica
+              manabita, reemplaza el “solo arroz + jugo dulce”: el brócoli (o una ensalada con maní) entra
+              <strong>antes</strong> para saciedad y mejor respuesta metabólica. No es castigo: es timing.
+            </p>
+          </div>
+
+          <div class="why-block">
+            <h4>Pescado / pollo / huevo como base (sin mariscos)</h4>
+            <p>
+              Proteína de calidad sostiene masa magra mientras baja grasa. Con alergia a mariscos, el motor
+              bloquea camarón/concha y prioriza pescados de carne o alternativas terrestres.
+            </p>
+          </div>
+
+          <div class="why-block">
+            <h4>Maní y aguacate — grasas buenas</h4>
+            <p>
+              Dan saciedad hormonal y energía estable. En Manabí el maní es culturalmente cercano: mejor
+              merienda que gaseosa o pan dulce. El “éxito” moderno de carnes y grasas buenas no es moda:
+              es señal de saciedad y menor pico de azúcar frente al discurso viejo de “solo carbohidratos”.
+            </p>
+          </div>
+
+          <div class="why-block">
+            <h4>Arroz a un tercio del plato</h4>
+            <p>
+              No se prohíbe la identidad del almuerzo ecuatoriano: se reordena. Primero proteína y vegetales,
+              luego el arroz. Así se respeta el gusto y se cambia el resultado.
+            </p>
+          </div>
+        </section>
+        </main>
+      </div>
+
+      <nav class="bottom-nav" aria-label="Navegación principal">
+        <a href="dashboard.html"><span class="nav-ico">◉</span>Inicio</a>
+        <a href="pacientes.html"><span class="nav-ico">☰</span>Pacientes</a>
+        <a href="agenda.html"><span class="nav-ico">▦</span>Agenda</a>
+        <a class="active" href="consulta.html"><span class="nav-ico">＋</span>Consulta</a>
+      </nav>
+    </div>
+    <script>
+      const resumenTexto = [
+        "Hola José, te envío el resumen de tu plan nutricional en Serena Costa:",
+        "",
+        "Meta: 85 kg (desde 94.5 kg) — plan recién acordado.",
+        "",
+        "3 reglas clave:",
+        "1) Proteína y grasas buenas como base (pescado, pollo, huevo, aguacate, coco — sin maní).",
+        "2) Arroz máximo un tercio del plato — primero proteína y vegetales.",
+        "3) Sin mariscos ni maní (alergias) · sin gaseosa en semana laboral.",
+        "",
+        "Merienda: aguacate o coco en lugar de pan dulce o gaseosa.",
+        "",
+        "Siguiente paso: revisar el PDF completo en consulta o pedirlo impreso.",
+        "",
+        "¡Ánimo con la semana!",
+      ].join("\n");
+
+      document.getElementById("btnWa").href = `https://wa.me/?text=${encodeURIComponent(resumenTexto)}`;
+
+      document.getElementById("btnCopy").addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(resumenTexto);
+          const btn = document.getElementById("btnCopy");
+          const prev = btn.textContent;
+          btn.textContent = "¡Copiado!";
+          setTimeout(() => {
+            btn.textContent = prev;
+          }, 1800);
+        } catch {
+          window.prompt("Copia este resumen:", resumenTexto);
+        }
+      });
+    </script>
+  </body>
+</html>

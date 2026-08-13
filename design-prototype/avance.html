@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Avance y simulación — Serena Costa</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true"></div>
+    <div class="tide-lines" aria-hidden="true"></div>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="dashboard.html">
+          <div class="brand-mark" aria-hidden="true"></div>
+          <div class="brand-text">
+            <span class="brand-name">Serena Costa</span>
+            <span class="brand-tag">Consultorio</span>
+          </div>
+        </a>
+        <nav>
+          <ul class="nav-list">
+            <li><a class="nav-link" href="dashboard.html">Inicio</a></li>
+            <li><a class="nav-link active" href="pacientes.html">Pacientes</a></li>
+            <li><a class="nav-link" href="agenda.html">Agenda</a></li>
+            <li><a class="nav-link" href="consulta.html">Nueva consulta</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-foot">
+          <p class="tiny muted" style="margin: 0">Estadísticas por consulta</p>
+          <a class="btn-logout" href="login.html">Cerrar sesión</a>
+        </div>
+      </aside>
+
+      <div>
+        <header class="mobile-top">
+          <a class="brand" href="dashboard.html">
+            <div class="brand-mark" aria-hidden="true"></div>
+            <div class="brand-text"><span class="brand-name">Avance</span></div>
+          </a>
+          <div class="mobile-top-actions">
+            <a class="btn btn-ghost btn-mini" href="login.html">Salir</a>
+            <a class="btn btn-primary btn-mini" href="consulta.html">Medida</a>
+          </div>
+        </header>
+
+        <main class="main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Pacientes · seguimiento</p>
+            <h1 class="page-title">Avance · María Rodríguez</h1>
+            <p class="page-sub">
+              Cada consulta actualiza gráficos. Entras aquí desde la lista de pacientes (Datos / Avance), no desde el menú lateral.
+            </p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-secondary" href="pacientes.html">← Pacientes</a>
+            <a class="btn btn-secondary" href="paciente.html">Ficha / datos</a>
+            <a class="btn btn-primary" href="consulta.html">Registrar nueva medida</a>
+          </div>
+        </header>
+
+        <div class="metric-strip" style="margin-bottom: 1.5rem">
+          <div class="metric-cell">
+            <div class="stat-label">Δ Peso</div>
+            <div class="stat-value">−1.8</div>
+            <div class="stat-hint">kg en 8 semanas</div>
+          </div>
+          <div class="metric-cell">
+            <div class="stat-label">Δ IMC</div>
+            <div class="stat-value">−0.9</div>
+            <div class="stat-hint">28.3 → 27.4</div>
+          </div>
+          <div class="metric-cell">
+            <div class="stat-label">Δ IGC</div>
+            <div class="stat-value">−1.5%</div>
+            <div class="stat-hint">Solo desde que hay capa B/D</div>
+          </div>
+          <div class="metric-cell">
+            <div class="stat-label">Δ Masa magra</div>
+            <div class="stat-value">+0.3</div>
+            <div class="stat-hint">kg · se preserva músculo</div>
+          </div>
+        </div>
+
+        <section class="goal-hero">
+          <div class="goal-ring" style="--p: 29" aria-label="Progreso hacia la meta: 29%">
+            <div class="goal-ring-inner">
+              <strong>29%</strong>
+              <span>del camino</span>
+            </div>
+          </div>
+          <div class="goal-copy">
+            <p class="eyebrow" style="margin: 0">Meta compartida · acordada en consulta</p>
+            <h2>Llegar a 68.0 kg (y ~28% de grasa)</h2>
+            <p style="margin: 0; max-width: 40rem">
+              Inicio 74.2 kg → hoy 72.4 kg → meta 68.0 kg. Ya bajó <strong>1.8 kg</strong> de los
+              <strong>6.2 kg</strong> del recorrido. Sirve para incentivar sin obsesionar: el % sube
+              con cada consulta que acerque a la meta.
+            </p>
+            <div class="goal-metrics">
+              <div class="goal-metric">
+                <div class="stat-label">Inicio</div>
+                <div class="stat-value">74.2</div>
+                <div class="stat-hint">kg · 10 jun</div>
+              </div>
+              <div class="goal-metric">
+                <div class="stat-label">Hoy</div>
+                <div class="stat-value">72.4</div>
+                <div class="stat-hint">kg · 05 ago</div>
+              </div>
+              <div class="goal-metric">
+                <div class="stat-label">Meta</div>
+                <div class="stat-value">68.0</div>
+                <div class="stat-hint">kg · fecha guía: oct</div>
+              </div>
+            </div>
+            <div class="btn-row" style="margin-top: 1rem">
+              <a class="btn btn-secondary btn-mini" href="consulta.html">Ajustar meta en consulta</a>
+              <span class="chip chip-ok">Motivación activa</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel" style="margin-bottom: 1.25rem">
+          <div class="split-head"><h2>Tabla comparativa (vs consulta anterior)</h2></div>
+          <div class="table-wrap">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Indicador</th>
+                <th>08 jul</th>
+                <th>05 ago</th>
+                <th>Cambio</th>
+                <th>%</th>
+                <th>Lectura</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Peso</td>
+                <td>73.6 kg</td>
+                <td>72.4 kg</td>
+                <td>−1.2</td>
+                <td>−1.6%</td>
+                <td><span class="chip chip-ok">Favorable</span></td>
+              </tr>
+              <tr>
+                <td>IMC</td>
+                <td>28.0</td>
+                <td>27.4</td>
+                <td>−0.6</td>
+                <td>−2.1%</td>
+                <td><span class="chip chip-ok">Favorable</span></td>
+              </tr>
+              <tr>
+                <td>IGC</td>
+                <td>33.5%</td>
+                <td>32.0%</td>
+                <td>−1.5 pp</td>
+                <td>−4.5%</td>
+                <td><span class="chip chip-ok">Favorable</span></td>
+              </tr>
+              <tr>
+                <td>Masa grasa</td>
+                <td>24.7 kg</td>
+                <td>23.2 kg</td>
+                <td>−1.5</td>
+                <td>−6.1%</td>
+                <td><span class="chip chip-ok">Favorable</span></td>
+              </tr>
+              <tr>
+                <td>Masa magra</td>
+                <td>48.9 kg</td>
+                <td>49.2 kg</td>
+                <td>+0.3</td>
+                <td>+0.6%</td>
+                <td><span class="chip chip-ok">Se mantiene</span></td>
+              </tr>
+              <tr>
+                <td>Agua corporal</td>
+                <td>47%</td>
+                <td>48%</td>
+                <td>+1 pp</td>
+                <td>+2.1%</td>
+                <td><span class="chip">Estable</span></td>
+              </tr>
+              <tr>
+                <td>ICC</td>
+                <td>0.84</td>
+                <td>0.82</td>
+                <td>−0.02</td>
+                <td>−2.4%</td>
+                <td><span class="chip chip-ok">Mejor distribución</span></td>
+              </tr>
+            </tbody>
+          </table>
+          </div>
+        </section>
+
+        <div class="grid-2">
+          <section class="panel">
+            <div class="split-head"><h2>Peso por consulta (kg)</h2></div>
+            <div class="chart chart-goal-line" style="--goal-y: 28%" data-goal-label="Meta 68 kg" aria-hidden="true">
+              <div class="bar" style="height: 92%" data-value="74.2" data-label="Jun"></div>
+              <div class="bar" style="height: 84%" data-value="73.6" data-label="Jul"></div>
+              <div class="bar" style="height: 72%" data-value="72.4" data-label="Ago"></div>
+              <div class="bar" style="height: 64%; opacity: 0.45; background: linear-gradient(180deg, #6a9a74, #4f7d5c)" data-value="≈71.0" data-label="Sim"></div>
+              <div class="bar has-goal" style="height: 28%; opacity: 0.35; background: linear-gradient(180deg, #9bc4a4, #4f7d5c)" data-value="68.0" data-label="Meta"></div>
+            </div>
+            <p class="tiny muted">
+              Valores en kg sobre cada barra. Línea / barra meta = 68.0 kg acordados. “Sim” ≈ próximo control si mantiene el plan.
+            </p>
+          </section>
+
+          <section class="panel">
+            <div class="split-head"><h2>Composición: grasa vs magra (kg)</h2></div>
+            <div class="chart" aria-hidden="true">
+              <div class="bar" style="height: 70%; background: linear-gradient(180deg, #c4786a, #b54a45)" data-value="24.7" data-label="Grasa Jul"></div>
+              <div class="bar" style="height: 62%; background: linear-gradient(180deg, #c4786a, #b54a45)" data-value="23.2" data-label="Grasa Ago"></div>
+              <div class="bar" style="height: 88%" data-value="48.9" data-label="Magra Jul"></div>
+              <div class="bar" style="height: 92%" data-value="49.2" data-label="Magra Ago"></div>
+            </div>
+            <p class="tiny muted">
+              Ideal: baja grasa (−1.5 kg) sin perder magra (+0.3 kg). Buen signo con dieta alta en proteína.
+            </p>
+          </section>
+        </div>
+
+        <div class="grid-2" style="margin-top: 1.25rem">
+          <section class="panel">
+            <div class="split-head"><h2>IMC en el tiempo</h2></div>
+            <div class="line-chart">
+              <svg viewBox="0 0 320 180" preserveAspectRatio="none" aria-hidden="true">
+                <text class="axis-label" x="4" y="18">29</text>
+                <text class="axis-label" x="4" y="70">28</text>
+                <text class="axis-label" x="4" y="122">27</text>
+                <text class="axis-label" x="4" y="168">26</text>
+                <line x1="28" y1="40" x2="300" y2="40" stroke="rgba(26,61,69,0.06)" />
+                <line x1="28" y1="90" x2="300" y2="90" stroke="rgba(26,61,69,0.06)" />
+                <line x1="28" y1="140" x2="300" y2="140" stroke="rgba(79,125,92,0.35)" stroke-dasharray="4 4" />
+                <text class="axis-label" x="232" y="134" fill="#4f7d5c">meta IMC ≈26.0</text>
+                <polyline
+                  fill="none"
+                  stroke="#2f6f78"
+                  stroke-width="3"
+                  points="40,28 120,55 210,88 300,110"
+                />
+                <polyline
+                  fill="none"
+                  stroke="#4f7d5c"
+                  stroke-width="2"
+                  stroke-dasharray="6 5"
+                  points="210,88 300,130"
+                />
+                <circle cx="40" cy="28" r="4" fill="#1a3d45" />
+                <circle cx="120" cy="55" r="4" fill="#1a3d45" />
+                <circle cx="210" cy="88" r="4" fill="#1a3d45" />
+                <circle cx="300" cy="130" r="4" fill="#4f7d5c" />
+                <text class="point-label" x="28" y="18">28.3</text>
+                <text class="point-label" x="108" y="45">28.0</text>
+                <text class="point-label" x="198" y="78">27.4</text>
+                <text class="point-label" x="268" y="120">≈26.8</text>
+                <text class="axis-label" x="32" y="178">Jun</text>
+                <text class="axis-label" x="112" y="178">Jul</text>
+                <text class="axis-label" x="202" y="178">Ago</text>
+                <text class="axis-label" x="280" y="178">Sim</text>
+              </svg>
+            </div>
+            <p class="tiny muted">Valores de IMC en cada punto · línea punteada = proyección · rayada verde = meta ≈26.0</p>
+          </section>
+
+          <section class="panel">
+            <div class="split-head"><h2>Agua corporal (%)</h2></div>
+            <div class="chart" aria-hidden="true">
+              <div class="bar" style="height: 55%; background: linear-gradient(180deg, #7eb8c4, #3d8a94)" data-value="47%" data-label="Jul"></div>
+              <div class="bar" style="height: 62%; background: linear-gradient(180deg, #7eb8c4, #3d8a94)" data-value="48%" data-label="Ago"></div>
+              <div class="bar" style="height: 68%; opacity: 0.45; background: linear-gradient(180deg, #7eb8c4, #3d8a94)" data-value="≈49%" data-label="Sim"></div>
+            </div>
+            <p class="tiny muted">
+              % sobre cada barra. Ayuda a no confundir “pérdida de agua” con pérdida de grasa (BIA o TBW).
+            </p>
+          </section>
+        </div>
+
+        <section class="panel" style="margin-top: 1.25rem">
+          <div class="split-head"><h2>Simulación de proceso</h2></div>
+          <div class="sim-note">
+            <p style="margin: 0 0 0.75rem; color: var(--sea-deep)">
+              <strong>Si continúa 8 semanas más</strong> con adherencia ≥75% al plan actual:
+            </p>
+            <ul class="meta" style="margin: 0; padding-left: 1.1rem; line-height: 1.7; color: var(--ink-soft)">
+              <li>Peso proyectado ≈ 70.2–70.8 kg → progreso a meta ~<strong>55–60%</strong></li>
+              <li>IMC proyectado ≈ 26.7–27.0</li>
+              <li>IGC proyectado ≈ 30–31% si se mantiene fuerza 3× semana</li>
+              <li>Masa magra: objetivo mantener ≥49 kg (no “adelgazar” a costa de músculo)</li>
+              <li>Riesgo principal: arroz protagonista + gaseosa en fines de semana largos</li>
+            </ul>
+          </div>
+          <p class="tiny muted" style="margin-top: 1rem">
+            Apoyo educativo en consulta — no es diagnóstico médico automático. La calidad de la proyección
+            mejora cuando hay ≥2 visitas con las mismas capas de datos.
+          </p>
+        </section>
+        </main>
+      </div>
+
+      <nav class="bottom-nav" aria-label="Navegación principal">
+        <a href="dashboard.html"><span class="nav-ico">◉</span>Inicio</a>
+        <a class="active" href="pacientes.html"><span class="nav-ico">☰</span>Pacientes</a>
+        <a href="agenda.html"><span class="nav-ico">▦</span>Agenda</a>
+        <a href="consulta.html"><span class="nav-ico">＋</span>Consulta</a>
+      </nav>
+    </div>
+  </body>
+</html>

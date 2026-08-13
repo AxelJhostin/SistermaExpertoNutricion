@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nueva consulta — Serena Costa</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true"></div>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="dashboard.html">
+          <div class="brand-mark" aria-hidden="true"></div>
+          <div class="brand-text">
+            <span class="brand-name">Serena Costa</span>
+            <span class="brand-tag">Consultorio</span>
+          </div>
+        </a>
+        <nav>
+          <ul class="nav-list">
+            <li><a class="nav-link" href="dashboard.html">Inicio</a></li>
+            <li><a class="nav-link" href="pacientes.html">Pacientes</a></li>
+            <li><a class="nav-link" href="agenda.html">Agenda</a></li>
+            <li><a class="nav-link active" href="consulta.html">Nueva consulta</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-foot">
+          <p class="tiny muted" style="margin: 0">Dra. Camila Vera</p>
+          <p class="tiny muted" style="margin: 0">Portoviejo · Manabí</p>
+          <a class="btn-logout" href="login.html">Cerrar sesión</a>
+        </div>
+      </aside>
+
+      <div>
+        <header class="mobile-top">
+          <a class="brand" href="dashboard.html">
+            <div class="brand-mark" aria-hidden="true"></div>
+            <div class="brand-text"><span class="brand-name">Consulta</span></div>
+          </a>
+          <div class="mobile-top-actions">
+            <a class="btn btn-ghost btn-mini" href="login.html">Salir</a>
+            <a class="btn btn-primary btn-mini" href="cuestionario.html">Siguiente</a>
+          </div>
+        </header>
+
+        <main class="main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Flujo guiado</p>
+            <h1 class="page-title">Registrar consulta</h1>
+            <p class="page-sub">
+              Evaluación completa por capas (opcionales). Luego el cuestionario experto arma el plan con reglas locales.
+            </p>
+          </div>
+        </header>
+
+        <div class="flow-hint" aria-label="Flujo de consulta">
+          <span class="on">1 Datos</span>
+          <span>2 Cuestionario</span>
+          <span>3 Plan</span>
+          <span>4 PDF</span>
+        </div>
+
+        <div class="steps">
+          <div class="step active"><span class="step-num">1</span> Datos y medidas</div>
+          <span class="step-sep"></span>
+          <div class="step"><span class="step-num">2</span> Cuestionario</div>
+          <span class="step-sep"></span>
+          <div class="step"><span class="step-num">3</span> Plan semanal</div>
+          <span class="step-sep"></span>
+          <div class="step"><span class="step-num">4</span> PDF</div>
+        </div>
+
+        <form class="panel stack" action="cuestionario.html" method="get">
+          <div class="split-head"><h2>Paciente</h2></div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="nombre">Nombre completo</label>
+              <input id="nombre" name="nombre" value="José Paredes" />
+            </div>
+            <div class="field">
+              <label for="edad">Edad</label>
+              <input id="edad" type="number" value="41" />
+            </div>
+            <div class="field">
+              <label for="sexo">Sexo biológico</label>
+              <select id="sexo">
+                <option>Masculino</option>
+                <option>Femenino</option>
+                <option>Otro / preferir no decir</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="ciudad">Ciudad / cantón</label>
+              <input id="ciudad" value="Manta" />
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="completeness" id="completeness">
+            <div class="completeness-top">
+              <strong>Riqueza de datos: 42%</strong>
+              <span class="tiny muted">Más medidas → más tablas e interpretación</span>
+            </div>
+            <div class="completeness-bar" aria-hidden="true"><span style="width: 42%"></span></div>
+            <ul class="unlock-list">
+              <li class="on">IMC</li>
+              <li class="on">BMR / TDEE</li>
+              <li class="on">ICC / riesgo</li>
+              <li class="on">IGC estimado</li>
+              <li>Pliegues → IGC fino</li>
+              <li>BIA → músculo / agua</li>
+              <li>Clínica extra</li>
+            </ul>
+          </div>
+
+          <div class="split-head" style="margin-top: 0.5rem">
+            <h2>Evaluación de esta consulta</h2>
+          </div>
+          <p class="tiny muted" style="margin-top: -0.5rem">
+            Solo peso y talla bastan para empezar. El resto es opcional: cada bloque desbloquea más estadísticas.
+          </p>
+
+          <details class="assess-section" open>
+            <summary>
+              <span>A · Esencial <span class="assess-badge">Recomendado</span></span>
+            </summary>
+            <div class="assess-body form-grid">
+              <div class="field">
+                <label for="peso">Peso (kg)</label>
+                <input id="peso" type="number" step="0.1" value="94.5" data-layer="a" />
+              </div>
+              <div class="field">
+                <label for="talla">Talla (m)</label>
+                <input id="talla" type="number" step="0.01" value="1.74" data-layer="a" />
+              </div>
+              <div class="field">
+                <label for="actividad">Nivel de actividad</label>
+                <select id="actividad" data-layer="a">
+                  <option>Sedentario</option>
+                  <option selected>Ligero (1–3 días/sem)</option>
+                  <option>Moderado (3–5 días/sem)</option>
+                  <option>Intenso (6–7 días/sem)</option>
+                  <option>Muy intenso / atleta</option>
+                </select>
+              </div>
+              <div class="field full">
+                <span class="field-legend" style="margin-bottom: 0.45rem">Meta compartida (incentivo)</span>
+                <p class="field-hint" style="margin: 0 0 0.65rem">
+                  Se acuerda con el paciente. El sistema calcula el % de progreso en Avance y PDF.
+                </p>
+                <div class="radio-row" style="margin-bottom: 0.75rem">
+                  <label class="option-pill">
+                    <input type="radio" name="meta_tipo" value="peso" checked data-layer="a" />
+                    <span>Peso (kg)</span>
+                  </label>
+                  <label class="option-pill">
+                    <input type="radio" name="meta_tipo" value="igc" data-layer="a" />
+                    <span>% grasa (IGC)</span>
+                  </label>
+                  <label class="option-pill">
+                    <input type="radio" name="meta_tipo" value="ambas" data-layer="a" />
+                    <span>Ambas</span>
+                  </label>
+                </div>
+              </div>
+              <div class="field">
+                <label for="peso_meta">Peso meta (kg)</label>
+                <input id="peso_meta" type="number" step="0.1" value="85" placeholder="Ej. 85" data-layer="a" />
+              </div>
+              <div class="field">
+                <label for="igc_meta">IGC meta (%)</label>
+                <input id="igc_meta" type="number" step="0.1" placeholder="Ej. 22" data-layer="a" />
+              </div>
+              <div class="field">
+                <label for="meta_fecha">Fecha guía (opcional)</label>
+                <input id="meta_fecha" type="month" value="2026-10" data-layer="a" />
+              </div>
+              <div class="field">
+                <label for="meta_nota">Frase motivadora (opcional)</label>
+                <input id="meta_nota" placeholder="Ej. sentirme ligero en la playa" data-layer="a" />
+              </div>
+            </div>
+          </details>
+
+          <details class="assess-section" open>
+            <summary>
+              <span>B · Circunferencias <span class="assess-badge">Opcional</span></span>
+            </summary>
+            <div class="assess-body">
+              <p class="field-hint" style="margin-top: 0">Desbloquea ICC, ICT, riesgo abdominal e IGC (método Navy).</p>
+              <div class="form-grid-3">
+                <div class="field">
+                  <label for="cintura">Cintura (cm)</label>
+                  <input id="cintura" type="number" value="102" data-layer="b" />
+                </div>
+                <div class="field">
+                  <label for="cadera">Cadera (cm)</label>
+                  <input id="cadera" type="number" value="108" data-layer="b" />
+                </div>
+                <div class="field">
+                  <label for="cuello">Cuello (cm)</label>
+                  <input id="cuello" type="number" value="41" data-layer="b" />
+                </div>
+                <div class="field">
+                  <label for="brazo">Brazo medio (cm)</label>
+                  <input id="brazo" type="number" placeholder="Opcional" data-layer="b" />
+                </div>
+                <div class="field">
+                  <label for="muslo">Muslo (cm)</label>
+                  <input id="muslo" type="number" placeholder="Opcional" data-layer="b" />
+                </div>
+                <div class="field">
+                  <label for="pantorrilla">Pantorrilla (cm)</label>
+                  <input id="pantorrilla" type="number" placeholder="Opcional" data-layer="b" />
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="assess-section">
+            <summary>
+              <span>C · Pliegues cutáneos <span class="assess-badge">Opcional</span></span>
+            </summary>
+            <div class="assess-body">
+              <p class="field-hint" style="margin-top: 0">
+                Con adipómetro: estima IGC más fino (Durnin–Womersley / Jackson–Pollock). En mm.
+              </p>
+              <div class="form-grid-3">
+                <div class="field">
+                  <label for="pl_triceps">Tríceps</label>
+                  <input id="pl_triceps" type="number" step="0.1" placeholder="mm" data-layer="c" />
+                </div>
+                <div class="field">
+                  <label for="pl_biceps">Bíceps</label>
+                  <input id="pl_biceps" type="number" step="0.1" placeholder="mm" data-layer="c" />
+                </div>
+                <div class="field">
+                  <label for="pl_subesc">Subescapular</label>
+                  <input id="pl_subesc" type="number" step="0.1" placeholder="mm" data-layer="c" />
+                </div>
+                <div class="field">
+                  <label for="pl_supra">Suprailiaco</label>
+                  <input id="pl_supra" type="number" step="0.1" placeholder="mm" data-layer="c" />
+                </div>
+                <div class="field">
+                  <label for="pl_abd">Abdominal</label>
+                  <input id="pl_abd" type="number" step="0.1" placeholder="mm" data-layer="c" />
+                </div>
+                <div class="field">
+                  <label for="pl_muslo">Muslo</label>
+                  <input id="pl_muslo" type="number" step="0.1" placeholder="mm" data-layer="c" />
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="assess-section">
+            <summary>
+              <span>D · Bioimpedancia (BIA) <span class="assess-badge">Si hay báscula</span></span>
+            </summary>
+            <div class="assess-body">
+              <p class="field-hint" style="margin-top: 0">
+                Si tienes Tanita/InBody u otra BIA, pega aquí los valores del aparato (prioridad sobre estimaciones).
+              </p>
+              <div class="form-grid-3">
+                <div class="field">
+                  <label for="bia_grasa">% grasa corporal</label>
+                  <input id="bia_grasa" type="number" step="0.1" placeholder="%" data-layer="d" />
+                </div>
+                <div class="field">
+                  <label for="bia_musculo">Masa muscular (kg)</label>
+                  <input id="bia_musculo" type="number" step="0.1" placeholder="kg" data-layer="d" />
+                </div>
+                <div class="field">
+                  <label for="bia_agua">Agua corporal (%)</label>
+                  <input id="bia_agua" type="number" step="0.1" placeholder="%" data-layer="d" />
+                </div>
+                <div class="field">
+                  <label for="bia_osea">Masa ósea (kg)</label>
+                  <input id="bia_osea" type="number" step="0.1" placeholder="kg" data-layer="d" />
+                </div>
+                <div class="field">
+                  <label for="bia_mb">Metabolismo basal (kcal)</label>
+                  <input id="bia_mb" type="number" placeholder="kcal" data-layer="d" />
+                </div>
+                <div class="field">
+                  <label for="bia_visceral">Grasa visceral (nivel)</label>
+                  <input id="bia_visceral" type="number" placeholder="Ej. 1–59" data-layer="d" />
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="assess-section">
+            <summary>
+              <span>E · Clínica y estilo de vida <span class="assess-badge">Opcional</span></span>
+            </summary>
+            <div class="assess-body form-grid">
+              <div class="field">
+                <label for="sueno">Horas de sueño / noche</label>
+                <input id="sueno" type="number" step="0.5" placeholder="Ej. 6.5" data-layer="e" />
+              </div>
+              <div class="field">
+                <label for="estres">Estrés percibido</label>
+                <select id="estres" data-layer="e">
+                  <option value="">—</option>
+                  <option>Bajo</option>
+                  <option>Medio</option>
+                  <option>Alto</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="pa">Presión arterial (mmHg)</label>
+                <input id="pa" placeholder="Ej. 128/82" data-layer="e" />
+              </div>
+              <div class="field">
+                <label for="glucosa">Glucosa en ayunas (mg/dL)</label>
+                <input id="glucosa" type="number" placeholder="Si tiene lab" data-layer="e" />
+              </div>
+              <div class="field full">
+                <label for="meds">Medicamentos / suplementos</label>
+                <input id="meds" placeholder="Opcional" data-layer="e" />
+              </div>
+              <div class="field full">
+                <label for="gi">Síntomas digestivos</label>
+                <input id="gi" placeholder="Ej. hinchazón, reflujo, estreñimiento…" data-layer="e" />
+              </div>
+              <div class="field full">
+                <span class="field-legend" style="margin-bottom: 0.4rem">Situación fisiológica</span>
+                <div class="radio-row">
+                  <label class="option-pill"><input type="radio" name="fisio" value="ninguna" checked data-layer="e" /><span>Ninguna</span></label>
+                  <label class="option-pill"><input type="radio" name="fisio" value="embarazo" data-layer="e" /><span>Embarazo</span></label>
+                  <label class="option-pill"><input type="radio" name="fisio" value="lactancia" data-layer="e" /><span>Lactancia</span></label>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <section class="panel panel-tight" style="margin-top: 1rem; background: var(--foam)">
+            <div class="split-head"><h3>Interpretación automática (preview)</h3></div>
+            <p class="tiny muted">En la app real se recalcula al instante. Prioridad: BIA → pliegues → circunferencias → IMC.</p>
+            <div class="derived-grid">
+              <div class="derived-card">
+                <div class="stat-label">IMC</div>
+                <div class="stat-value">31.2</div>
+                <div class="stat-hint">Obesidad grado I</div>
+              </div>
+              <div class="derived-card">
+                <div class="stat-label">IGC est. (Navy)</div>
+                <div class="stat-value">28%</div>
+                <div class="stat-hint">Con cintura + cuello + talla</div>
+              </div>
+              <div class="derived-card">
+                <div class="stat-label">Masa grasa</div>
+                <div class="stat-value">26.5</div>
+                <div class="stat-hint">kg · peso × IGC</div>
+              </div>
+              <div class="derived-card">
+                <div class="stat-label">Masa magra</div>
+                <div class="stat-value">68.0</div>
+                <div class="stat-hint">kg · peso − grasa</div>
+              </div>
+              <div class="derived-card locked">
+                <div class="stat-label">Músculo / agua</div>
+                <div class="stat-value">—</div>
+                <div class="stat-hint">Completa capa D (BIA)</div>
+              </div>
+              <div class="derived-card">
+                <div class="stat-label">ICC · ICT</div>
+                <div class="stat-value">0.94</div>
+                <div class="stat-hint">ICC alto · ICT 0.59 (riesgo↑)</div>
+              </div>
+              <div class="derived-card">
+                <div class="stat-label">BMR</div>
+                <div class="stat-value">1780</div>
+                <div class="stat-hint">kcal · Mifflin-St Jeor</div>
+              </div>
+              <div class="derived-card">
+                <div class="stat-label">TDEE est.</div>
+                <div class="stat-value">2450</div>
+                <div class="stat-hint">kcal · actividad ligera</div>
+              </div>
+              <div class="derived-card locked">
+                <div class="stat-label">IGC por pliegues</div>
+                <div class="stat-value">—</div>
+                <div class="stat-hint">Completa capa C</div>
+              </div>
+            </div>
+          </section>
+
+          <div class="divider"></div>
+          <div class="split-head"><h2>Objetivo y contexto local</h2></div>
+          <div class="form-grid">
+            <div class="field full">
+              <label for="objetivo">¿Qué se quiere lograr?</label>
+              <select id="objetivo">
+                <option>Pérdida de grasa / salud metabólica</option>
+                <option>Composición corporal</option>
+                <option>Mantener y educar hábitos</option>
+                <option>Ganar masa muscular</option>
+                <option>Energía y digestión</option>
+              </select>
+            </div>
+            <fieldset class="field full allergy-block" id="allergyBlock" data-state="on">
+              <legend class="field-legend">Alergias / intolerancias</legend>
+
+              <div class="option-set">
+                <span class="field-legend" style="font-weight: 500; color: var(--muted)">¿Presenta alergias o intolerancias conocidas?</span>
+                <div class="radio-row" role="radiogroup" aria-label="Presencia de alergias">
+                  <label class="option-pill">
+                    <input type="radio" name="alergia_estado" value="si" checked />
+                    <span>Sí</span>
+                  </label>
+                  <label class="option-pill">
+                    <input type="radio" name="alergia_estado" value="no" />
+                    <span>No</span>
+                  </label>
+                  <label class="option-pill">
+                    <input type="radio" name="alergia_estado" value="evaluacion" />
+                    <span>En evaluación</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="allergy-details option-set">
+                <span class="field-legend" style="font-weight: 500; color: var(--muted)">Marca todas las que apliquen</span>
+                <div class="check-grid">
+                  <label class="option-pill">
+                    <input type="checkbox" name="alergia_item" value="mariscos" checked />
+                    <span>Mariscos</span>
+                  </label>
+                  <label class="option-pill">
+                    <input type="checkbox" name="alergia_item" value="pescado" />
+                    <span>Pescado</span>
+                  </label>
+                  <label class="option-pill">
+                    <input type="checkbox" name="alergia_item" value="mani" checked />
+                    <span>Maní</span>
+                  </label>
+                  <label class="option-pill">
+                    <input type="checkbox" name="alergia_item" value="lacteos" checked />
+                    <span>Lácteos / queso</span>
+                  </label>
+                  <label class="option-pill">
+                    <input type="checkbox" name="alergia_item" value="huevo" />
+                    <span>Huevo</span>
+                  </label>
+                  <label class="option-pill">
+                    <input type="checkbox" name="alergia_item" value="gluten" />
+                    <span>Gluten</span>
+                  </label>
+                  <label class="option-pill">
+                    <input type="checkbox" name="alergia_item" value="soja" />
+                    <span>Soja</span>
+                  </label>
+                  <label class="option-pill">
+                    <input type="checkbox" name="alergia_item" value="frutos_secos" />
+                    <span>Frutos secos</span>
+                  </label>
+                  <label class="option-pill">
+                    <input type="checkbox" name="alergia_item" value="otra" />
+                    <span>Otra</span>
+                  </label>
+                </div>
+
+                <div class="option-set">
+                  <span class="field-legend" style="font-weight: 500; color: var(--muted)">Tipo principal</span>
+                  <div class="radio-row" role="radiogroup" aria-label="Tipo de reacción">
+                    <label class="option-pill">
+                      <input type="radio" name="alergia_tipo" value="alergia" checked />
+                      <span>Alergia</span>
+                    </label>
+                    <label class="option-pill">
+                      <input type="radio" name="alergia_tipo" value="intolerancia" />
+                      <span>Intolerancia</span>
+                    </label>
+                    <label class="option-pill">
+                      <input type="radio" name="alergia_tipo" value="ambas" />
+                      <span>Ambas / mixto</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="option-set">
+                  <span class="field-legend" style="font-weight: 500; color: var(--muted)">Severidad reportada</span>
+                  <div class="radio-row" role="radiogroup" aria-label="Severidad">
+                    <label class="option-pill">
+                      <input type="radio" name="alergia_severidad" value="leve" />
+                      <span>Leve</span>
+                    </label>
+                    <label class="option-pill">
+                      <input type="radio" name="alergia_severidad" value="moderada" checked />
+                      <span>Moderada</span>
+                    </label>
+                    <label class="option-pill">
+                      <input type="radio" name="alergia_severidad" value="grave" />
+                      <span>Grave</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="alergia_otra">Detalle / otra (opcional)</label>
+                  <input id="alergia_otra" name="alergia_otra" placeholder="Ej. reacción a camarón y queso fresco…" />
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="field full">
+              <label for="come">¿Qué come habitualmente? (Manabí / Ecuador)</label>
+              <textarea id="come" rows="3">Arroz en casi todas las comidas, pan en desayuno, frituras ocasionales, gaseosa, plátano maduro, poco pescado aunque vive en costa.</textarea>
+            </div>
+            <div class="field full">
+              <label for="nocome">¿Qué no come o rechaza?</label>
+              <textarea id="nocome" rows="2">Mariscos · hígado · ensaladas “solo lechuga”</textarea>
+            </div>
+          </div>
+
+          <div class="btn-row" style="justify-content: flex-end; margin-top: 0.5rem">
+            <a class="btn btn-secondary" href="paciente.html">Cancelar</a>
+            <button class="btn btn-primary" type="submit">Continuar al cuestionario</button>
+          </div>
+        </form>
+        </main>
+      </div>
+
+      <nav class="bottom-nav" aria-label="Navegación principal">
+        <a href="dashboard.html"><span class="nav-ico">◉</span>Inicio</a>
+        <a href="pacientes.html"><span class="nav-ico">☰</span>Pacientes</a>
+        <a href="agenda.html"><span class="nav-ico">▦</span>Agenda</a>
+        <a class="active" href="consulta.html"><span class="nav-ico">＋</span>Consulta</a>
+      </nav>
+    </div>
+    <script>
+      const block = document.getElementById("allergyBlock");
+      document.querySelectorAll('input[name="alergia_estado"]').forEach((radio) => {
+        radio.addEventListener("change", () => {
+          block.dataset.state = radio.value === "si" ? "on" : "off";
+        });
+      });
+
+      function layerScore(layer, weight) {
+        const nodes = [...document.querySelectorAll(`[data-layer="${layer}"]`)];
+        if (!nodes.length) return 0;
+        const filled = nodes.filter((el) => String(el.value || "").trim() !== "").length;
+        return (filled / nodes.length) * weight;
+      }
+
+      function refreshCompleteness() {
+        const score = Math.round(
+          layerScore("a", 30) +
+            layerScore("b", 25) +
+            layerScore("c", 20) +
+            layerScore("d", 15) +
+            layerScore("e", 10)
+        );
+        const box = document.getElementById("completeness");
+        box.querySelector("strong").textContent = `Riqueza de datos: ${score}%`;
+        box.querySelector(".completeness-bar > span").style.width = `${score}%`;
+
+        const hasB = [...document.querySelectorAll("[data-layer=b]")].some((el) => el.value);
+        const hasC = [...document.querySelectorAll("[data-layer=c]")].some((el) => el.value);
+        const hasD = [...document.querySelectorAll("[data-layer=d]")].some((el) => el.value);
+        const hasE = [...document.querySelectorAll("[data-layer=e]")].some((el) => el.value);
+        const items = box.querySelectorAll(".unlock-list li");
+        // indices: 0 IMC, 1 BMR, 2 ICC, 3 IGC, 4 pliegues, 5 BIA, 6 clinica
+        items[2].classList.toggle("on", hasB);
+        items[3].classList.toggle("on", hasB);
+        items[4].classList.toggle("on", hasC);
+        items[5].classList.toggle("on", hasD);
+        items[6].classList.toggle("on", hasE);
+      }
+
+      document.querySelectorAll("[data-layer]").forEach((el) => {
+        el.addEventListener("input", refreshCompleteness);
+        el.addEventListener("change", refreshCompleteness);
+      });
+      refreshCompleteness();
+    </script>
+  </body>
+</html>

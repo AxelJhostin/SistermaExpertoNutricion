@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Agenda — Serena Costa</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true"></div>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="dashboard.html">
+          <div class="brand-mark" aria-hidden="true"></div>
+          <div class="brand-text">
+            <span class="brand-name">Serena Costa</span>
+            <span class="brand-tag">Consultorio</span>
+          </div>
+        </a>
+        <nav>
+          <ul class="nav-list">
+            <li><a class="nav-link" href="dashboard.html">Inicio</a></li>
+            <li><a class="nav-link" href="pacientes.html">Pacientes</a></li>
+            <li><a class="nav-link active" href="agenda.html">Agenda</a></li>
+            <li><a class="nav-link" href="consulta.html">Nueva consulta</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-foot">
+          <p class="tiny muted" style="margin: 0">Citas de 1 hora</p>
+          <p class="tiny muted" style="margin: 0">Lun–Vie · 08:00–17:00</p>
+          <a class="btn-logout" href="login.html">Cerrar sesión</a>
+        </div>
+      </aside>
+
+      <div>
+        <header class="mobile-top">
+          <a class="brand" href="dashboard.html">
+            <div class="brand-mark" aria-hidden="true"></div>
+            <div class="brand-text"><span class="brand-name">Agenda</span></div>
+          </a>
+          <div class="mobile-top-actions">
+            <a class="btn btn-ghost btn-mini" href="login.html">Salir</a>
+            <a class="btn btn-primary btn-mini" href="#reservar">Reservar</a>
+          </div>
+        </header>
+
+        <main class="main">
+          <header class="topbar">
+            <div>
+              <p class="eyebrow">Consultorio</p>
+              <h1 class="page-title">Agenda</h1>
+              <p class="page-sub">Bloques de 1 hora. Reserva y avisa al paciente por WhatsApp en un toque.</p>
+            </div>
+            <div class="btn-row">
+              <a class="btn btn-secondary" href="pacientes.html">Pacientes</a>
+              <a class="btn btn-primary" href="#reservar">Reservar cita</a>
+            </div>
+          </header>
+
+          <section class="panel" style="margin-bottom: 1rem">
+            <div class="cal-toolbar">
+              <div class="btn-row">
+                <button class="btn btn-secondary btn-mini" type="button">← Ant.</button>
+                <button class="btn btn-secondary btn-mini" type="button">Hoy</button>
+                <button class="btn btn-secondary btn-mini" type="button">Sig. →</button>
+              </div>
+              <h2 class="cal-week-label">10 – 14 ago 2026</h2>
+            </div>
+
+            <div class="cal-scroll">
+              <div class="calendar-board" aria-label="Calendario semanal">
+                <div class="cal-corner"></div>
+                <div class="cal-day-head"><strong>Lun</strong><span>10</span></div>
+                <div class="cal-day-head"><strong>Mar</strong><span>11</span></div>
+                <div class="cal-day-head"><strong>Mié</strong><span>12</span></div>
+                <div class="cal-day-head"><strong>Jue</strong><span>13</span></div>
+                <div class="cal-day-head"><strong>Vie</strong><span>14</span></div>
+
+                <div class="cal-time">08:00</div>
+                <div class="cal-slot"><a class="appt" href="paciente.html"><strong>María R.</strong>Seguimiento</a></div>
+                <div class="cal-slot free"></div>
+                <div class="cal-slot free"></div>
+                <div class="cal-slot"><a class="appt" href="paciente.html"><strong>Luis C.</strong>Control</a></div>
+                <div class="cal-slot free"></div>
+
+                <div class="cal-time">09:00</div>
+                <div class="cal-slot free"></div>
+                <div class="cal-slot"><a class="appt booked-warn" href="paciente.html"><strong>José P.</strong>1ª visita</a></div>
+                <div class="cal-slot"><a class="appt" href="paciente.html"><strong>María R.</strong>09:30</a></div>
+                <div class="cal-slot free"></div>
+                <div class="cal-slot free"></div>
+
+                <div class="cal-time">10:00</div>
+                <div class="cal-slot free"></div>
+                <div class="cal-slot free"></div>
+                <div class="cal-slot free"></div>
+                <div class="cal-slot"><a class="appt" href="paciente.html"><strong>Ana Z.</strong>Hábitos</a></div>
+                <div class="cal-slot free"></div>
+
+                <div class="cal-time">11:00</div>
+                <div class="cal-slot"><a class="appt booked-warn" href="paciente.html"><strong>José P.</strong>Cuestionario</a></div>
+                <div class="cal-slot free"></div>
+                <div class="cal-slot free"></div>
+                <div class="cal-slot free"></div>
+                <div class="cal-slot free"></div>
+
+                <div class="cal-time">15:00</div>
+                <div class="cal-slot free"></div>
+                <div class="cal-slot free"></div>
+                <div class="cal-slot"><a class="appt" href="paciente.html"><strong>Ana Z.</strong>Plan</a></div>
+                <div class="cal-slot free"></div>
+                <div class="cal-slot free"></div>
+
+                <div class="cal-time">16:00</div>
+                <div class="cal-slot free"></div>
+                <div class="cal-slot free"></div>
+                <div class="cal-slot free"></div>
+                <div class="cal-slot free"></div>
+                <div class="cal-slot free"></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel" style="margin-bottom: 1rem">
+            <div class="split-head"><h2>Hoy · avisar por WhatsApp</h2></div>
+            <div class="row-list">
+              <div class="row-item" style="cursor: default">
+                <div class="avatar">MR</div>
+                <div>
+                  <strong>María Rodríguez</strong>
+                  <div class="meta">Mié 12 · 09:30–10:30 · Seguimiento</div>
+                </div>
+                <a
+                  class="btn btn-wa btn-mini"
+                  target="_blank"
+                  rel="noopener"
+                  href="https://wa.me/?text=Hola%20Mar%C3%ADa%20%F0%9F%91%8B%0ATe%20recuerdo%20tu%20cita%20en%20Serena%20Costa%3A%0A%E2%80%A2%20Mi%C3%A9rcoles%2012%20ago%0A%E2%80%A2%2009%3A30%20(1%20hora)%0A%E2%80%A2%20Trae%20ropa%20c%C3%B3moda%20para%20medidas.%0A%C2%A1Te%20esperamos!"
+                >Avisar WA</a>
+              </div>
+              <div class="row-item" style="cursor: default">
+                <div class="avatar">JP</div>
+                <div>
+                  <strong>José Paredes</strong>
+                  <div class="meta">Mar 11 · 09:00–10:00 · Primera visita</div>
+                </div>
+                <a
+                  class="btn btn-wa btn-mini"
+                  target="_blank"
+                  rel="noopener"
+                  href="https://wa.me/?text=Hola%20Jos%C3%A9%2C%20te%20recuerdo%20tu%20cita%20en%20Serena%20Costa%3A%20martes%2011%20ago%2C%2009%3A00%20(1%20hora).%20Primera%20visita%20%E2%80%94%20traemos%20medidas%20y%20cuestionario."
+                >Avisar WA</a>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel" id="reservar">
+            <div class="split-head"><h2>Reservar cita (1 hora)</h2></div>
+            <form class="booking-form" action="agenda.html" method="get">
+              <div class="field">
+                <label for="paciente">Paciente</label>
+                <select id="paciente">
+                  <option>María Rodríguez</option>
+                  <option selected>José Paredes</option>
+                  <option>Ana Zambrano</option>
+                  <option>Luis Cedeño</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="tipo">Tipo</label>
+                <select id="tipo">
+                  <option>Primera visita</option>
+                  <option selected>Seguimiento</option>
+                  <option>Control de medidas</option>
+                  <option>Entrega de plan</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="fecha">Fecha</label>
+                <input id="fecha" type="date" value="2026-08-13" />
+              </div>
+              <div class="field">
+                <label for="hora">Hora</label>
+                <select id="hora">
+                  <option>08:00</option>
+                  <option>09:00</option>
+                  <option>10:00</option>
+                  <option>11:00</option>
+                  <option selected>15:00</option>
+                  <option>16:00</option>
+                </select>
+                <span class="field-hint">Duración fija: 1 hora</span>
+              </div>
+              <div class="field full">
+                <label for="nota">Nota</label>
+                <input id="nota" placeholder="Qué traer / foco de la cita" />
+              </div>
+              <div class="btn-row full" style="justify-content: flex-end">
+                <button class="btn btn-wa-soft" type="button" id="btnAvisar">Guardar y avisar WA</button>
+                <button class="btn btn-primary" type="submit">Guardar reserva</button>
+              </div>
+            </form>
+          </section>
+        </main>
+      </div>
+
+      <nav class="bottom-nav" aria-label="Navegación principal">
+        <a href="dashboard.html"><span class="nav-ico">◉</span>Inicio</a>
+        <a href="pacientes.html"><span class="nav-ico">☰</span>Pacientes</a>
+        <a class="active" href="agenda.html"><span class="nav-ico">▦</span>Agenda</a>
+        <a href="consulta.html"><span class="nav-ico">＋</span>Consulta</a>
+      </nav>
+    </div>
+    <script>
+      document.getElementById("btnAvisar").addEventListener("click", () => {
+        const p = document.getElementById("paciente").value;
+        const f = document.getElementById("fecha").value;
+        const h = document.getElementById("hora").value;
+        const msg = `Hola ${p}, te confirmo tu cita en Serena Costa:\n• Fecha: ${f}\n• Hora: ${h} (1 hora)\n¡Te esperamos!`;
+        window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, "_blank");
+      });
+    </script>
+  </body>
+</html>

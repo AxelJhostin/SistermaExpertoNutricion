@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cuestionario experto — Serena Costa</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true"></div>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="dashboard.html">
+          <div class="brand-mark" aria-hidden="true"></div>
+          <div class="brand-text">
+            <span class="brand-name">Serena Costa</span>
+            <span class="brand-tag">Consultorio</span>
+          </div>
+        </a>
+        <nav>
+          <ul class="nav-list">
+            <li><a class="nav-link" href="dashboard.html">Inicio</a></li>
+            <li><a class="nav-link" href="pacientes.html">Pacientes</a></li>
+            <li><a class="nav-link" href="agenda.html">Agenda</a></li>
+            <li><a class="nav-link active" href="consulta.html">Nueva consulta</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-foot">
+          <p class="tiny muted" style="margin: 0">Motor de reglas · fase híbrida</p>
+          <a class="btn-logout" href="login.html">Cerrar sesión</a>
+        </div>
+      </aside>
+
+      <div>
+        <header class="mobile-top">
+          <a class="brand" href="dashboard.html">
+            <div class="brand-mark" aria-hidden="true"></div>
+            <div class="brand-text"><span class="brand-name">Cuestionario</span></div>
+          </a>
+          <div class="mobile-top-actions">
+            <a class="btn btn-ghost btn-mini" href="login.html">Salir</a>
+            <a class="btn btn-primary btn-mini" href="plan-semanal.html">Plan</a>
+          </div>
+        </header>
+
+        <main class="main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Sistema experto</p>
+            <h1 class="page-title">Preguntas que guían el plan</h1>
+            <p class="page-sub">
+              Las respuestas activan reglas: restricciones, timing de fibra, priorización de proteína/grasas buenas
+              y sustituciones de comidas típicas manabitas.
+            </p>
+          </div>
+        </header>
+
+        <div class="flow-hint" aria-label="Flujo de consulta">
+          <span class="done">1 Datos</span>
+          <span class="on">2 Cuestionario</span>
+          <span>3 Plan</span>
+          <span>4 PDF</span>
+        </div>
+
+        <div class="steps">
+          <div class="step done"><span class="step-num">1</span> Datos</div>
+          <span class="step-sep"></span>
+          <div class="step active"><span class="step-num">2</span> Cuestionario</div>
+          <span class="step-sep"></span>
+          <div class="step"><span class="step-num">3</span> Plan</div>
+          <span class="step-sep"></span>
+          <div class="step"><span class="step-num">4</span> PDF</div>
+        </div>
+
+        <section class="panel question-block stack">
+          <div>
+            <p class="eyebrow">Pregunta 3 de 8</p>
+            <h2 style="font-size: 1.6rem; color: var(--sea-deep)">
+              En el almuerzo manabita, ¿qué suele ocupar más el plato?
+            </h2>
+            <p>Esto define cómo redistribuimos proteína, grasa buena y volumen de carbohidratos.</p>
+          </div>
+
+          <div class="choice-grid">
+            <button class="choice selected" type="button">
+              <strong>Arroz como protagonista</strong>
+              <span>Montículo grande + poca proteína · patrón común a corregir</span>
+            </button>
+            <button class="choice" type="button">
+              <strong>Proteína al centro (pescado/pollo/carne)</strong>
+              <span>Mejor base · ajustamos guarniciones</span>
+            </button>
+            <button class="choice" type="button">
+              <strong>Frituras / empanizados frecuentes</strong>
+              <span>Reemplazo por cocción húmeda o plancha</span>
+            </button>
+            <button class="choice" type="button">
+              <strong>Plátano / yuca en gran volumen</strong>
+              <span>Se mantienen, pero con porción y timing</span>
+            </button>
+          </div>
+
+          <div class="callout">
+            <strong>Regla que se activaría:</strong> si arroz protagonista + objetivo metabólico →
+            “invertir el plato”: proteína + vegetales primero; arroz a ⅓; añadir fibra (ej. brócoli o ensalada
+            con maní) <em>antes</em> del almuerzo pesado para saciedad y glucosa más estable.
+          </div>
+
+          <div class="btn-row" style="justify-content: space-between">
+            <a class="btn btn-secondary" href="consulta.html">Atrás</a>
+            <a class="btn btn-primary" href="plan-semanal.html">Siguiente · generar plan</a>
+          </div>
+        </section>
+
+        <section class="panel" style="margin-top: 1.25rem">
+          <div class="split-head"><h3>Otras preguntas del flujo (preview)</h3></div>
+          <ul class="meta" style="margin: 0; padding-left: 1.1rem; line-height: 1.8">
+            <li>¿Horario más caótico: desayuno, almuerzo o noche?</li>
+            <li>¿Gaseosa / jugos industriales / alcohol — frecuencia?</li>
+            <li>¿Puede cocinar pescado de río/mar 3+ veces/semana? (sin mariscos si hay alergia)</li>
+            <li>¿Maní, aguacate, coco: tolerancia y gusto?</li>
+            <li>¿Actividad física real esta semana?</li>
+            <li>¿Qué comida típica le duele “dejar” emocionalmente?</li>
+          </ul>
+        </section>
+        </main>
+      </div>
+
+      <nav class="bottom-nav" aria-label="Navegación principal">
+        <a href="dashboard.html"><span class="nav-ico">◉</span>Inicio</a>
+        <a href="pacientes.html"><span class="nav-ico">☰</span>Pacientes</a>
+        <a href="agenda.html"><span class="nav-ico">▦</span>Agenda</a>
+        <a class="active" href="consulta.html"><span class="nav-ico">＋</span>Consulta</a>
+      </nav>
+    </div>
+    <script>
+      document.querySelectorAll(".choice").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".choice").forEach((b) => b.classList.remove("selected"));
+          btn.classList.add("selected");
+        });
+      });
+    </script>
+  </body>
+</html>

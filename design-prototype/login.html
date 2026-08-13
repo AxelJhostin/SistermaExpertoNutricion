@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Serena Costa — Acceso</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="page-auth">
+    <div class="atmosphere" aria-hidden="true"></div>
+    <div class="tide-lines" aria-hidden="true"></div>
+
+    <main class="auth-page page">
+      <section class="auth-hero art-hero">
+        <div class="hero-orb hero-orb-a" aria-hidden="true"></div>
+        <div class="hero-orb hero-orb-b" aria-hidden="true"></div>
+        <div class="hero-orb hero-orb-c" aria-hidden="true"></div>
+
+        <svg class="hero-wave" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true">
+          <path
+            class="wave-path wave-1"
+            d="M0,120 C200,40 400,180 600,100 C800,20 1000,140 1200,80 L1200,200 L0,200 Z"
+          />
+          <path
+            class="wave-path wave-2"
+            d="M0,140 C220,80 380,160 600,120 C820,80 980,160 1200,110 L1200,200 L0,200 Z"
+          />
+        </svg>
+
+        <a class="brand hero-brand reveal" href="index.html">
+          <div class="brand-mark brand-mark-lg" aria-hidden="true"></div>
+          <div class="brand-text">
+            <span class="brand-name">Serena Costa</span>
+            <span class="brand-tag">Nutrición clínica · Manabí</span>
+          </div>
+        </a>
+
+        <div class="hero-copy">
+          <p class="hero-kicker reveal delay-1">Consultorio</p>
+          <h1 class="reveal delay-2">
+            <span class="display-line">Entra a tu</span>
+            <span class="display-line italic-line">espacio clínico.</span>
+          </h1>
+          <p class="reveal delay-3">Continúa con pacientes, agenda, planes y avance.</p>
+        </div>
+
+        <div class="hero-foot-row reveal delay-4">
+          <p class="hero-foot"><a href="index.html" style="color: inherit; text-decoration: underline">← Volver al inicio</a></p>
+        </div>
+      </section>
+
+      <section class="auth-panel">
+        <div class="auth-box glass-panel reveal delay-2">
+          <div class="auth-ornament" aria-hidden="true"></div>
+          <p class="eyebrow">Acceso profesional</p>
+          <h2>Bienvenida</h2>
+          <p>Ingresa para continuar con tu jornada clínica.</p>
+
+          <form class="stack" action="dashboard.html" method="get">
+            <div class="field">
+              <label for="email">Correo profesional</label>
+              <input id="email" type="email" placeholder="nutricionista@consultorio.ec" value="dra.vera@serenacosta.ec" />
+            </div>
+            <div class="field">
+              <label for="pass">Contraseña</label>
+              <input id="pass" type="password" value="••••••••" />
+            </div>
+            <button class="btn btn-primary btn-shine" type="submit">Entrar al consultorio</button>
+          </form>
+
+          <div class="divider"></div>
+          <p class="tiny muted">
+            Persistencia local en el MVP. Supabase llegará cuando el backend esté listo.
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

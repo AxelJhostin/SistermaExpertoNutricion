@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PDF plan nutricional — Serena Costa</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="atmosphere no-print" aria-hidden="true"></div>
+
+    <div class="pdf-actions no-print">
+      <a class="btn btn-secondary" href="plan-semanal.html">← Volver al plan</a>
+      <div class="btn-row">
+        <button class="btn btn-secondary" type="button" id="btnCopiar">Copiar resumen</button>
+        <a
+          class="btn btn-wa"
+          id="btnWa"
+          target="_blank"
+          rel="noopener"
+          href="#"
+        >WhatsApp</a>
+        <button class="btn btn-primary" type="button" onclick="window.print()">Imprimir / PDF</button>
+      </div>
+    </div>
+
+    <article class="pdf-sheet page">
+      <div class="pdf-meta">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true"></div>
+          <div class="brand-text">
+            <span class="brand-name">Serena Costa</span>
+            <span class="brand-tag">Plan + avance educativo</span>
+          </div>
+        </div>
+        <div>
+          <div><strong>Paciente:</strong> María Rodríguez</div>
+          <div><strong>Consulta actual:</strong> 05 ago 2026</div>
+          <div><strong>Consulta anterior:</strong> 08 jul 2026</div>
+          <div><strong>Profesional:</strong> Dra. Camila Vera</div>
+        </div>
+      </div>
+
+      <h1 style="font-size: 1.65rem; margin-bottom: 0.35rem">Tu plan y tu avance</h1>
+      <p>
+        Aquí ves <strong>cómo vas</strong>, las reglas de la semana y
+        <strong>por qué</strong> cada alimento importa — con enfoque manabita.
+      </p>
+
+      <section class="summary-card no-print" style="margin: 1rem 0 1.25rem">
+        <p class="eyebrow" style="margin: 0">Resumen de 1 minuto</p>
+        <h2 style="font-size: 1.15rem; margin: 0.25rem 0 0.35rem">Para leer en voz alta en consulta</h2>
+        <ol>
+          <li>Meta compartida: 68 kg · vas al <strong>29%</strong> del camino (74.2 → 72.4).</li>
+          <li>Proteína + grasas buenas primero; arroz máximo un tercio del plato.</li>
+          <li>Sin gaseosa en días laborales; merienda: maní o aguacate.</li>
+          <li>Brócoli/fibra antes o junto al almuerzo pesado (timing).</li>
+          <li>Próxima cita: agendar control de medidas en 3–4 semanas.</li>
+        </ol>
+      </section>
+
+      <h2 style="font-size: 1.15rem; margin-top: 1.35rem">1. Resultados vs consulta anterior</h2>
+      <p style="font-size: 0.95rem">
+        <strong>Meta compartida:</strong> 68.0 kg · progreso <strong>29%</strong>
+        (inicio 74.2 → hoy 72.4 → meta 68.0).
+      </p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Indicador</th>
+              <th>Anterior</th>
+              <th>Actual</th>
+              <th>Cambio</th>
+              <th>%</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Peso</td>
+              <td>73.6 kg</td>
+              <td>72.4 kg</td>
+              <td>−1.2 kg</td>
+              <td>−1.6%</td>
+            </tr>
+            <tr>
+              <td>IMC</td>
+              <td>28.0</td>
+              <td>27.4</td>
+              <td>−0.6</td>
+              <td>−2.1%</td>
+            </tr>
+            <tr>
+              <td>IGC</td>
+              <td>33.5%</td>
+              <td>32.0%</td>
+              <td>−1.5 pp</td>
+              <td>−4.5%</td>
+            </tr>
+            <tr>
+              <td>Masa grasa</td>
+              <td>24.7 kg</td>
+              <td>23.2 kg</td>
+              <td>−1.5 kg</td>
+              <td>−6.1%</td>
+            </tr>
+            <tr>
+              <td>Masa magra</td>
+              <td>48.9 kg</td>
+              <td>49.2 kg</td>
+              <td>+0.3 kg</td>
+              <td>+0.6%</td>
+            </tr>
+            <tr>
+              <td>Agua</td>
+              <td>47%</td>
+              <td>48%</td>
+              <td>+1 pp</td>
+              <td>+2.1%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="compare-grid">
+        <div class="compare-item">
+          <div class="label">Peso</div>
+          <div class="vals">73.6 → 72.4 kg</div>
+          <div class="delta">−1.6%</div>
+        </div>
+        <div class="compare-item">
+          <div class="label">IMC</div>
+          <div class="vals">28.0 → 27.4</div>
+          <div class="delta">−2.1%</div>
+        </div>
+        <div class="compare-item">
+          <div class="label">IGC</div>
+          <div class="vals">33.5% → 32.0%</div>
+          <div class="delta">−4.5%</div>
+        </div>
+      </div>
+
+      <h2 style="font-size: 1.15rem; margin-top: 1.35rem">2. Reglas de la semana</h2>
+      <ul>
+        <li><strong>Base del plato:</strong> proteína + grasas buenas.</li>
+        <li><strong>Arroz:</strong> máximo un tercio; vegetales y proteína primero.</li>
+        <li><strong>Bebidas:</strong> sin gaseosa en días laborales.</li>
+        <li><strong>Meriendas:</strong> maní o aguacate en porción.</li>
+      </ul>
+
+      <h2 style="font-size: 1.15rem; margin-top: 1.15rem">3. Menú ancla (Lun–Dom)</h2>
+      <div class="table-wrap">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Día</th>
+              <th>Almuerzo</th>
+              <th>Merienda</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Lun</td><td>Pollo + ensalada + arroz ⅓</td><td>Maní</td></tr>
+            <tr><td>Mar</td><td>Corvina + yuca + brócoli</td><td>Aguacate</td></tr>
+            <tr><td>Mié</td><td>Carne magra + ensalada</td><td>Plátano verde corto</td></tr>
+            <tr><td>Jue</td><td>Seco de pollo adaptado</td><td>Maní</td></tr>
+            <tr><td>Vie</td><td>Lentejas + carne + ensalada</td><td>Coco porción</td></tr>
+            <tr><td>Sáb</td><td>Familiar: proteína primero</td><td>Fruta</td></tr>
+            <tr><td>Dom</td><td>Pescado + vegetales</td><td>Maní</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 style="font-size: 1.15rem; margin-top: 1.15rem">4. Por qué estas comidas</h2>
+      <h3 style="font-size: 1rem">Brócoli / fibra — timing</h3>
+      <p>
+        La fibra forma un “colchón”: el azúcar de arroz/yuca sube más despacio. Ideal
+        <strong>antes o junto</strong> al almuerzo típico ecuatoriano.
+      </p>
+      <h3 style="font-size: 1rem">Proteínas y grasas buenas</h3>
+      <p>
+        Saciedad y protección de músculo. Maní, aguacate y coco (porciones) encajan con Manabí.
+      </p>
+      <h3 style="font-size: 1rem">Arroz — proporción</h3>
+      <p>Se reduce el volumen, no la identidad del plato.</p>
+
+      <h2 style="font-size: 1.15rem; margin-top: 1.15rem">5. Restricciones</h2>
+      <ul>
+        <li>Gaseosas y jugos industriales en la semana laboral.</li>
+        <li>Frituras como costumbre diaria.</li>
+        <li>Respetar alergias de la ficha.</li>
+      </ul>
+
+      <p class="tiny muted" style="margin-top: 1.75rem; border-top: 1px solid #ddd; padding-top: 0.75rem">
+        Apoyo educativo en consulta. No reemplaza indicación médica especializada.
+        Serena Costa · Portoviejo, Manabí.
+      </p>
+    </article>
+
+    <script>
+      const resumen = `Serena Costa — resumen para María Rodríguez
+• Meta 68 kg · progreso 29% (74.2 → 72.4)
+• Proteína + grasas buenas primero; arroz a ⅓
+• Sin gaseosa laboral; merienda maní/aguacate
+• Fibra/brócoli junto al almuerzo
+• Próximo control en 3–4 semanas
+Te adjunto / imprimimos el plan completo en consulta.`;
+
+      const wa = document.getElementById("btnWa");
+      wa.href = `https://wa.me/?text=${encodeURIComponent(resumen)}`;
+
+      document.getElementById("btnCopiar").addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(resumen);
+          const btn = document.getElementById("btnCopiar");
+          btn.textContent = "Copiado";
+          setTimeout(() => (btn.textContent = "Copiar resumen"), 1600);
+        } catch {
+          alert("No se pudo copiar. Selecciona el texto del resumen manualmente.");
+        }
+      });
+    </script>
+  </body>
+</html>

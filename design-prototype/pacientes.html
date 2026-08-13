@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pacientes — Serena Costa</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true"></div>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="dashboard.html">
+          <div class="brand-mark" aria-hidden="true"></div>
+          <div class="brand-text">
+            <span class="brand-name">Serena Costa</span>
+            <span class="brand-tag">Consultorio</span>
+          </div>
+        </a>
+        <nav>
+          <ul class="nav-list">
+            <li><a class="nav-link" href="dashboard.html">Inicio</a></li>
+            <li><a class="nav-link active" href="pacientes.html">Pacientes</a></li>
+            <li><a class="nav-link" href="agenda.html">Agenda</a></li>
+            <li><a class="nav-link" href="consulta.html">Nueva consulta</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-foot">
+          <p class="tiny muted" style="margin: 0">Avance y datos viven aquí</p>
+          <a class="btn-logout" href="login.html">Cerrar sesión</a>
+        </div>
+      </aside>
+
+      <div>
+        <header class="mobile-top">
+          <a class="brand" href="dashboard.html">
+            <div class="brand-mark" aria-hidden="true"></div>
+            <div class="brand-text"><span class="brand-name">Pacientes</span></div>
+          </a>
+          <div class="mobile-top-actions">
+            <a class="btn btn-ghost btn-mini" href="login.html">Salir</a>
+            <a class="btn btn-primary btn-mini" href="consulta.html">Nuevo</a>
+          </div>
+        </header>
+
+        <main class="main">
+          <header class="topbar">
+            <div>
+              <p class="eyebrow">Registro clínico</p>
+              <h1 class="page-title">Pacientes</h1>
+              <p class="page-sub">Desde cada persona: datos, avance, agendar o WhatsApp. Sin menús extras.</p>
+            </div>
+            <div class="btn-row">
+              <a class="btn btn-secondary" href="agenda.html">Agenda</a>
+              <a class="btn btn-primary" href="consulta.html">Nueva consulta</a>
+            </div>
+          </header>
+
+          <section class="panel" style="margin-bottom: 1rem">
+            <div class="field">
+              <label for="q">Buscar</label>
+              <input id="q" type="search" placeholder="Nombre, alergia o ciudad…" />
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="table-wrap">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th>Paciente</th>
+                    <th>Meta</th>
+                    <th>Última visita</th>
+                    <th>IMC</th>
+                    <th>Estado</th>
+                    <th>Acciones</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <a href="paciente.html"><strong>María Rodríguez</strong></a>
+                      <div class="meta">34 años · Portoviejo</div>
+                    </td>
+                    <td><span class="chip chip-ok">29%</span></td>
+                    <td>05 ago</td>
+                    <td>27.4</td>
+                    <td><span class="chip chip-ok">En plan</span></td>
+                    <td>
+                      <div class="actions-cell">
+                        <a class="btn btn-secondary btn-mini" href="paciente.html">Datos</a>
+                        <a class="btn btn-primary btn-mini" href="avance.html">Avance</a>
+                        <a class="btn btn-wa-soft btn-mini" href="https://wa.me/?text=Hola%20Mar%C3%ADa%2C%20te%20escribo%20desde%20Serena%20Costa%20para%20tu%20seguimiento." target="_blank" rel="noopener">WA</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <a href="paciente.html"><strong>José Paredes</strong></a>
+                      <div class="meta">41 · Manta · alergias</div>
+                    </td>
+                    <td><span class="chip">—</span></td>
+                    <td>Hoy</td>
+                    <td>31.2</td>
+                    <td><span class="chip chip-warn">Cuestionario</span></td>
+                    <td>
+                      <div class="actions-cell">
+                        <a class="btn btn-secondary btn-mini" href="paciente.html">Datos</a>
+                        <a class="btn btn-primary btn-mini" href="avance.html">Avance</a>
+                        <a class="btn btn-ghost btn-mini" href="agenda.html">Agendar</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <a href="paciente.html"><strong>Ana Zambrano</strong></a>
+                      <div class="meta">28 años · Chone</div>
+                    </td>
+                    <td><span class="chip chip-ok">61%</span></td>
+                    <td>28 jul</td>
+                    <td>24.1</td>
+                    <td><span class="chip">Seguimiento</span></td>
+                    <td>
+                      <div class="actions-cell">
+                        <a class="btn btn-secondary btn-mini" href="paciente.html">Datos</a>
+                        <a class="btn btn-primary btn-mini" href="avance.html">Avance</a>
+                        <a class="btn btn-wa-soft btn-mini" href="https://wa.me/?text=Hola%20Ana%2C%20te%20envio%20un%20recordatorio%20de%20Serena%20Costa." target="_blank" rel="noopener">WA</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <a href="paciente.html"><strong>Luis Cedeño</strong></a>
+                      <div class="meta">52 años · Bahía</div>
+                    </td>
+                    <td><span class="chip chip-ok">44%</span></td>
+                    <td>12 jul</td>
+                    <td>29.8</td>
+                    <td><span class="chip chip-ok">En plan</span></td>
+                    <td>
+                      <div class="actions-cell">
+                        <a class="btn btn-secondary btn-mini" href="paciente.html">Datos</a>
+                        <a class="btn btn-primary btn-mini" href="avance.html">Avance</a>
+                        <a class="btn btn-ghost btn-mini" href="agenda.html">Agendar</a>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </main>
+      </div>
+
+      <nav class="bottom-nav" aria-label="Navegación principal">
+        <a href="dashboard.html"><span class="nav-ico">◉</span>Inicio</a>
+        <a class="active" href="pacientes.html"><span class="nav-ico">☰</span>Pacientes</a>
+        <a href="agenda.html"><span class="nav-ico">▦</span>Agenda</a>
+        <a href="consulta.html"><span class="nav-ico">＋</span>Consulta</a>
+      </nav>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dashboard — Serena Costa</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/landing.css" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true"></div>
+    <div class="tide-lines" aria-hidden="true"></div>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="dashboard.html">
+          <div class="brand-mark" aria-hidden="true"></div>
+          <div class="brand-text">
+            <span class="brand-name">Serena Costa</span>
+            <span class="brand-tag">Consultorio</span>
+          </div>
+        </a>
+        <nav>
+          <ul class="nav-list">
+            <li><a class="nav-link active" href="dashboard.html">Inicio</a></li>
+            <li><a class="nav-link" href="pacientes.html">Pacientes</a></li>
+            <li><a class="nav-link" href="agenda.html">Agenda</a></li>
+            <li><a class="nav-link" href="consulta.html">Nueva consulta</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-foot">
+          <p class="tiny muted" style="margin: 0">Dra. Camila Vera</p>
+          <p class="tiny muted" style="margin: 0">Portoviejo · Manabí</p>
+          <a class="btn-logout" href="login.html">Cerrar sesión</a>
+        </div>
+      </aside>
+
+      <div>
+        <header class="mobile-top">
+          <a class="brand" href="dashboard.html">
+            <div class="brand-mark" aria-hidden="true"></div>
+            <div class="brand-text">
+              <span class="brand-name">Serena Costa</span>
+            </div>
+          </a>
+          <div class="mobile-top-actions">
+            <a class="btn btn-ghost btn-mini" href="login.html">Salir</a>
+            <a class="btn btn-secondary btn-mini" href="consulta.html">Consulta</a>
+          </div>
+        </header>
+
+        <main class="main">
+          <section class="dash-hero reveal">
+            <div class="dash-hero-copy">
+              <p class="eyebrow">Hoy · brisa de miércoles</p>
+              <h1 class="page-title display-title">
+                Tu consultorio
+                <em>en calma</em>
+              </h1>
+              <p class="page-sub">
+                Empieza por la agenda del día o retoma un paciente. El flujo es siempre el mismo — claro como la marea.
+              </p>
+              <div class="btn-row" style="margin-top: 1rem">
+                <a class="btn btn-secondary" href="agenda.html">Agenda</a>
+                <a class="btn btn-primary btn-shine" href="consulta.html">Nueva consulta</a>
+              </div>
+            </div>
+            <div class="dash-hero-art" aria-hidden="true">
+              <div class="mock mock-mini-dash">
+                <div class="mock-chrome">
+                  <span></span><span></span><span></span>
+                  <em>hoy</em>
+                </div>
+                <div class="mock-mini-body">
+                  <div class="mock-goal-ring">29%</div>
+                  <div>
+                    <strong>María · meta</strong>
+                    <span>72.4 → 68 kg</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <div class="flow-hint reveal delay-1" aria-label="Flujo del sistema">
+            <span class="on">1 Paciente</span>
+            <span>2 Consulta</span>
+            <span>3 Cuestionario</span>
+            <span>4 Plan</span>
+            <span>5 PDF / WhatsApp</span>
+          </div>
+
+          <div class="metric-art reveal delay-2">
+            <article class="metric-tile">
+              <span class="metric-halo" aria-hidden="true"></span>
+              <div class="stat-label">Pacientes</div>
+              <div class="stat-value">24</div>
+              <div class="stat-hint">3 nuevos este mes</div>
+            </article>
+            <article class="metric-tile">
+              <span class="metric-halo" aria-hidden="true"></span>
+              <div class="stat-label">Hoy</div>
+              <div class="stat-value">5</div>
+              <div class="stat-hint">citas · 1 h c/u</div>
+            </article>
+            <article class="metric-tile">
+              <span class="metric-halo" aria-hidden="true"></span>
+              <div class="stat-label">Planes</div>
+              <div class="stat-value">18</div>
+              <div class="stat-hint">motor de reglas</div>
+            </article>
+            <article class="metric-tile metric-tile-accent">
+              <span class="metric-halo" aria-hidden="true"></span>
+              <div class="stat-label">Enviados</div>
+              <div class="stat-value">12</div>
+              <div class="stat-hint">PDF / WhatsApp</div>
+            </article>
+          </div>
+
+          <div class="grid-2 stack-lg">
+            <section class="panel panel-lift reveal delay-3">
+              <div class="split-head">
+                <h2>Próximas citas</h2>
+                <a class="btn btn-ghost btn-mini" href="agenda.html">Ver agenda</a>
+              </div>
+              <div class="row-list">
+                <a class="row-item row-item-art" href="paciente.html">
+                  <div class="avatar">MR</div>
+                  <div>
+                    <strong>María Rodríguez</strong>
+                    <div class="meta">09:30 · Seguimiento · meta 29%</div>
+                  </div>
+                  <span class="chip chip-ok">Lista</span>
+                </a>
+                <a class="row-item row-item-art" href="paciente.html">
+                  <div class="avatar">JP</div>
+                  <div>
+                    <strong>José Paredes</strong>
+                    <div class="meta">11:00 · Primera visita · alergias</div>
+                  </div>
+                  <span class="chip chip-warn">Cuestionario</span>
+                </a>
+                <a class="row-item row-item-art" href="paciente.html">
+                  <div class="avatar">AZ</div>
+                  <div>
+                    <strong>Ana Zambrano</strong>
+                    <div class="meta">15:30 · Entrega de plan</div>
+                  </div>
+                  <span class="chip">Plan</span>
+                </a>
+              </div>
+            </section>
+
+            <section class="panel panel-lift panel-coast reveal delay-4">
+              <div class="split-head"><h2>Enfoque clínico</h2></div>
+              <div class="callout callout-art" style="margin-bottom: 1rem">
+                <strong>Base del éxito:</strong> proteína + grasas buenas. Arroz y ultraprocesados al mínimo.
+                El paciente entiende el <em>porqué</em>.
+              </div>
+              <div class="pyramid pyramid-art">
+                <div class="pyramid-tier tier-tip">Mínimo<small>Azúcares · ultraprocesados</small></div>
+                <div class="pyramid-tier tier-top">Moderar<small>Harinas · arroz excesivo</small></div>
+                <div class="pyramid-tier tier-mid">Diario<small>Vegetales · fibra · porciones locales</small></div>
+                <div class="pyramid-tier tier-base">Base<small>Pescado, huevos, carnes · grasas buenas</small></div>
+              </div>
+            </section>
+          </div>
+        </main>
+      </div>
+
+      <nav class="bottom-nav" aria-label="Navegación principal">
+        <a class="active" href="dashboard.html"><span class="nav-ico">◉</span>Inicio</a>
+        <a href="pacientes.html"><span class="nav-ico">☰</span>Pacientes</a>
+        <a href="agenda.html"><span class="nav-ico">▦</span>Agenda</a>
+        <a href="consulta.html"><span class="nav-ico">＋</span>Consulta</a>
+      </nav>
+    </div>
+  </body>
+</html>
